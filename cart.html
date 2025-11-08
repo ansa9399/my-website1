@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ecommerce website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <section id="header">
+        <a class="logo" href="#"><img src="img/logo.png" alt=""></a>
+        <div>
+            <ul id="nav-bar">
+                <li><a href="#" id="close"><i class="fa-solid fa-xmark"></i></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a  href="shop.html">Shop</a></li>
+                <!--to keep shop anchor tag highlighted when we r in shop page addclass=pass-->
+                <li><a   href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a  href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="pass" class="bg"><i class="fa-solid fa-bag-shopping"></i></a></li>
+
+            </ul>
+
+        </div>
+        <div id="mobile">
+            <a href="cart.html" style="color:#1a1a1a"><i class="fa-solid fa-bag-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i> <!--  /*onclick="nav()"  for logic1-->
+        </div>
+    </section>
+    <section id="page-header" class="about-header">
+
+        <h2># lets talk</h2>
+
+        <p>WE LOVE TO HEAR FROM YOU!</p>
+
+    </section>
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+               <tr>
+                <td>Remove</td>
+                <td>Image</td>
+                 <td>Product</td>
+                  <td>Price</td>
+                   <td>quantity</td>
+                    <td>subtotal</td>
+               </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td> <a href=""><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="img/products/f1.jpg" alt=""></td>
+                    <td>cartoon astranaut t-shirts</td>
+                    <td>$788.1</td>
+                    <td><input type="number" value="1"></td>
+                    <td>$788.1</td>
+                </tr>
+                <tr>
+                    <td> <a href=""><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="img/products/f2.jpg" alt=""></td>
+                    <td>cartoon astranaut t-shirts</td>
+                    <td>$788.1</td>
+                    <td><input type="number" value="1"></td>
+                    <td>$788.1</td>
+                </tr>
+                <tr>
+                    <td> <a href=""><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="img/products/f3.jpg" alt=""></td>
+                    <td>cartoon astranaut t-shirts</td>
+                    <td>$788.1</td>
+                    <td><input type="number" value="1"></td>
+                    <td>$788.1</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+    <section id="cart-add" class="section-p1">
+        <div id="coupon">
+            <h3>apply coupon</h3>
+            <div>
+                <input type="text" placeholder="enter your coupon">
+                <button class="normal">Apply</button>
+            </div>
+        </div>
+        <div id="subtotal">
+            <h3>cart total</h3>
+            <table>
+                <tr>
+                    <td>cart subtotal</td>
+                    <td>$1112</td>
+                </tr>
+                   <tr>
+                    <td>Shipping</td>
+                    <td>Free</td>
+                </tr>
+                 <tr>
+                    <td><strong>total</strong></td>
+                    <td><strong>$1112</strong></td>
+                </tr>
+            </table>
+            <button class="normal">proceed to checkout</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="footercover">
+            <div class="col">
+                <img class="logo" src="img/logo.png" alt="">
+                <h4>contact</h4>
+                <p><strong>Address:</strong> 562 wallinton road ,street 62,san francisco</p>
+                <p>phone no: +12345432/+65123445</p>
+                <p><strong>hours:</strong>10:00-18:00 ,mon-sat</p>
+                <div class="follow">
+                    <h4>follow us</h4>
+                    <div class="icon">
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-youtube"></i>
+                        <i class="fab fa-pinterest-p"></i>
+                        <i></i>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col">
+                <h4>About</h4>
+                <a href="#">about us</a>
+                <a href="#">delivery info</a>
+                <a href="#">terms & conditions</a>
+                <a href="#">contact us</a>
+            </div>
+            <div class="col ">
+                <h4>my account</h4>
+                <a href="#">sign in</a>
+                <a href="#">my wish list</a>
+                <a href="#">help</a>
+                <a href="#">view cart</a>
+                <a href="#">track my order</a>
+            </div>
+            <div class="col install">
+                <h4>install app</h4>
+                <p>from playstore or google</p>
+                <div class="row">
+                    <img src="img/pay/app.jpg" alt="">
+                    <img src="img/pay/play.jpg" alt="">
+                </div>
+                <p>secured payment gateway</p>
+                <img src="img/pay/pay.png" alt="">
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>c 2022,tech2 etc...html css javascript website official source</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ecommerce website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <section id="header">
+        <a class="logo" href="#"><img src="img/logo.png" alt=""></a>
+        <div>
+            <ul id="nav-bar">
+                <li><a href="#" id="close"><i class="fa-solid fa-xmark"></i></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a  href="shop.html">Shop</a></li>
+                <!--to keep shop anchor tag highlighted when we r in shop page addclass=pass-->
+                <li><a   href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="pass" href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="bg"><i class="fa-solid fa-bag-shopping"></i></a></li>
+
+            </ul>
+
+        </div>
+        <div id="mobile">
+            <a href="cart.html" style="color:#1a1a1a"><i class="fa-solid fa-bag-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i> <!--  /*onclick="nav()"  for logic1-->
+        </div>
+    </section>
+    <section id="page-header" class="about-header">
+
+        <h2># lets talk</h2>
+
+        <p>WE LOVE TO HEAR FROM YOU!</p>
+
+    </section>
+    <section id="contact-details" class="section-p1">
+      <div class="details">
+        <span>GET IN TOUCH</span>
+        <h2>visit one of our agency location or contact us</h2>
+        <h3>Head office</h3>
+        <div>
+            <ul>
+                <li>
+                    <i class="fas fa-map"></i>
+                    <p>56 glassford steel glass glow G1 1UL NEWYORK</p>
+                </li>
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    <p>contact@example.com</p>
+                </li>
+                   <li>
+                    <i class="fas fa-phone-alt"></i>
+                    <p>contact@example.com</p>
+                </li>
+                 <li>
+                    <i class="far fa-clock"></i>
+                    <p>monday -saturday 9am to 16pm</p>
+                </li>
+            </ul>
+        </div>
+      </div>
+      <div class="map" >
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3302.616292545906!2d74.83487971063536!3d34.130571713479206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e18f02ce97bbd5%3A0xbe54c314d37eabd3!2z2qnYtNmF24zYsSDbjNmI2YbbjNmI2LHYs9m524w!5e0!3m2!1sen!2sin!4v1762508522597!5m2!1sen!2sin" width="650" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+    <section id="form-details" class="section-p1">
+       <form action="">
+        <span>LEAVE A MESSAGE</span>
+        <h2>we love to hear from you</h2>
+        <input type="text" placeholder="yourname" >
+         <input type="email" placeholder="email" >
+          <input type="text" placeholder="subject" >
+          <textarea name="" id="" cols="30" rows="10" placeholder="your message"></textarea>
+          <button class="normal" type="submit">submit </button>
+       </form>
+       <div class="people">
+        <div>
+            <img src="img/people/1.png" alt="">
+            <p><span>john doe</span> Senior Marketting Manager <br>Phone:+000 123 736 45 <br>Email:contact@email.com</p>
+        </div>
+         <div>
+            <img src="img/people/2.png" alt="">
+            <p><span>peter smith</span> Senior finance  Manager <br>Phone:+000 123 736 45 <br>Email:contact@email.com</p>
+        </div>
+         <div>
+            <img src="img/people/3.png" alt="">
+            <p><span>hailey josh</span> Senior IT Manager <br>Phone:+000 123 736 45 <br>Email:contact@email.com</p>
+        </div>
+       </div>
+    </section>
+   
+
+    <section id="newsletter" class="section-p1 margin-m1">
+        <div class="newsdesc">
+            <h4>sign up for newsletter</h4>
+            <p>get email updates about our latest shop and <span style="color:yellow">special offers</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="your email address">
+            <button>sign up</button>
+        </div>
+    </section>
+    <footer class="section-p1">
+        <div class="footercover">
+            <div class="col">
+                <img class="logo" src="img/logo.png" alt="">
+                <h4>contact</h4>
+                <p><strong>Address:</strong> 562 wallinton road ,street 62,san francisco</p>
+                <p>phone no: +12345432/+65123445</p>
+                <p><strong>hours:</strong>10:00-18:00 ,mon-sat</p>
+                <div class="follow">
+                    <h4>follow us</h4>
+                    <div class="icon">
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-youtube"></i>
+                        <i class="fab fa-pinterest-p"></i>
+                        <i></i>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col">
+                <h4>About</h4>
+                <a href="#">about us</a>
+                <a href="#">delivery info</a>
+                <a href="#">terms & conditions</a>
+                <a href="#">contact us</a>
+            </div>
+            <div class="col ">
+                <h4>my account</h4>
+                <a href="#">sign in</a>
+                <a href="#">my wish list</a>
+                <a href="#">help</a>
+                <a href="#">view cart</a>
+                <a href="#">track my order</a>
+            </div>
+            <div class="col install">
+                <h4>install app</h4>
+                <p>from playstore or google</p>
+                <div class="row">
+                    <img src="img/pay/app.jpg" alt="">
+                    <img src="img/pay/play.jpg" alt="">
+                </div>
+                <p>secured payment gateway</p>
+                <img src="img/pay/pay.png" alt="">
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>c 2022,tech2 etc...html css javascript website official source</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
